@@ -2,7 +2,7 @@
 
 Project delivery, run through AI agents. &nbsp;→&nbsp; **[charliema.website](https://charliema.website)**
 
-| | |
+| Project | What it is |
 |---|---|
 | **[OfferRoute](https://github.com/HerrMar/offerroute)** | A Mac app that runs a job search end to end. [Site](https://charliema.website/offerroute/) · [Demo](https://charliema.website/offerroute/demo/) · [Delivery record](https://charliema.website/work/offerroute/) |
 | **[agent-ops-notes](https://github.com/HerrMar/agent-ops-notes)** | Field notes, templates and delivery data from running that project through AI coding agents. |
